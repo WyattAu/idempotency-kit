@@ -1,0 +1,14 @@
+# idempotency-kit
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [idempotency-kit](https://docs.rs/idempotency-kit): v?, 
+
+## Docs
+
+- [idempotency-kit site](https://idempotency-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/idempotency-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
