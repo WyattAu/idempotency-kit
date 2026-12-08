@@ -1,10 +1,10 @@
 # idempotency-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Idempotency keys for Rust: scoped BLAKE3 key derivation, TTL claims with response replay, pluggable memory/redis stores. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [idempotency-kit](https://docs.rs/idempotency-kit): v?, 
+- [idempotency-kit](https://docs.rs/idempotency-kit): v1.0.1, Idempotency keys for Rust: scoped BLAKE3 key derivation, TTL claims with response replay, pluggable memory/redis stores
 
 ## Docs
 
