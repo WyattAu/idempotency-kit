@@ -11,4 +11,4 @@ jobs:
     with:
       tier: a
       all-features: true
-      runs-on: kit-rust # kit-fj-v1 adopt
+      runs-on: kit-rust # kit-fj-v1 adopt r2
