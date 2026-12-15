@@ -1,0 +1,12 @@
+name: docs
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  docs:
+    uses: wyatt_admin/spec-standards/.forgejo/workflows/docs.yml@kit-fj-v1
+    with:
+      tier: k
