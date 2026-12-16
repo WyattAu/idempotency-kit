@@ -12,3 +12,4 @@ jobs:
       tier: a
       all-features: true
       runs-on: kit-rust # kit-fj-v1 adopt r2
+# pilot final 1511
