@@ -26,3 +26,4 @@ jobs:
 # verification on f8848e1 (estate image, no dtolnay) 2108
 # TRUE final round (kit-fj-v1 synced, estate image) 2240
 # TRUE final round (kit-fj-v1 @ 38b15ff, tag actually synced) 2240
+# verification on kit-fj-v1 @ f8848e1 (transformer kit, estate image) 2304
