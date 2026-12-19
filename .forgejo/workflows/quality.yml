@@ -25,3 +25,4 @@ jobs:
 # TRUE verification round (kit-fj-v1 @ fdfde52) 0839
 # verification on f8848e1 (estate image, no dtolnay) 2108
 # TRUE final round (kit-fj-v1 synced, estate image) 2240
+# TRUE final round (kit-fj-v1 @ 38b15ff, tag actually synced) 2240
