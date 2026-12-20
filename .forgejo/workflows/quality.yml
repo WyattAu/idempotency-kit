@@ -33,3 +33,4 @@ jobs:
 # verification on kit-fj-v1 (current github main transformed) 0213
 # verification on kit-fj-v1 (step-level guards) 0316
 # verification on kit-fj-v1 (step-level guards) 0318
+# DEFINITIVE verification (kit-fj-v1 @ 38b15ff, tag actually synced) 0505
