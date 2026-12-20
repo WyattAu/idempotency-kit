@@ -30,3 +30,4 @@ jobs:
 # DEFINITIVE verification (forgejo 17 recovered, kit 38b15ff, estate image) 0022
 # verification on the PROVEN kit (6b11f3f file, estate image) 0041
 # verification on kit-fj-v1 @ afca71e (if: reordered) 0201
+# verification on kit-fj-v1 (current github main transformed) 0213
