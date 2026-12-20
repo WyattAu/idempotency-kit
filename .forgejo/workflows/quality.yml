@@ -29,3 +29,4 @@ jobs:
 # verification on kit-fj-v1 @ f8848e1 (transformer kit, estate image) 2304
 # DEFINITIVE verification (forgejo 17 recovered, kit 38b15ff, estate image) 0022
 # verification on the PROVEN kit (6b11f3f file, estate image) 0041
+# verification on kit-fj-v1 @ afca71e (if: reordered) 0201
