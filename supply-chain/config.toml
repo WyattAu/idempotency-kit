@@ -287,6 +287,10 @@ criteria = "safe-to-run"
 version = "1.2.2"
 criteria = "safe-to-deploy"
 
+[[exemptions.form_urlencoded]]
+version = "1.2.3"
+criteria = "safe-to-deploy"
+
 [[exemptions.futures]]
 version = "0.3.34"
 criteria = "safe-to-deploy"
@@ -445,6 +449,10 @@ criteria = "safe-to-deploy"
 
 [[exemptions.idempotency-kit]]
 version = "0.1.0"
+criteria = "safe-to-deploy"
+
+[[exemptions.idempotency-kit]]
+version = "1.0.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.ident_case]]
@@ -615,6 +623,10 @@ criteria = "safe-to-run"
 version = "0.2.17"
 criteria = "safe-to-deploy"
 
+[[exemptions.pin-project-lite]]
+version = "0.2.19"
+criteria = "safe-to-deploy"
+
 [[exemptions.plotters]]
 version = "0.3.7"
 criteria = "safe-to-run"
@@ -747,6 +759,10 @@ criteria = "safe-to-run"
 version = "0.23.45"
 criteria = "safe-to-run"
 
+[[exemptions.rustls]]
+version = "0.23.49"
+criteria = "safe-to-run"
+
 [[exemptions.rustls-native-certs]]
 version = "0.8.4"
 criteria = "safe-to-run"
@@ -757,6 +773,10 @@ criteria = "safe-to-run"
 
 [[exemptions.rustls-webpki]]
 version = "0.103.15"
+criteria = "safe-to-run"
+
+[[exemptions.rustls-webpki]]
+version = "0.103.17"
 criteria = "safe-to-run"
 
 [[exemptions.rustversion]]
@@ -799,16 +819,32 @@ criteria = "safe-to-run"
 version = "1.0.229"
 criteria = "safe-to-deploy"
 
+[[exemptions.serde]]
+version = "1.0.230"
+criteria = "safe-to-deploy"
+
 [[exemptions.serde_core]]
 version = "1.0.229"
+criteria = "safe-to-deploy"
+
+[[exemptions.serde_core]]
+version = "1.0.230"
 criteria = "safe-to-deploy"
 
 [[exemptions.serde_derive]]
 version = "1.0.229"
 criteria = "safe-to-deploy"
 
+[[exemptions.serde_derive]]
+version = "1.0.230"
+criteria = "safe-to-deploy"
+
 [[exemptions.serde_json]]
 version = "1.0.151"
+criteria = "safe-to-run"
+
+[[exemptions.serde_json]]
+version = "1.0.157"
 criteria = "safe-to-run"
 
 [[exemptions.serde_repr]]
@@ -927,6 +963,10 @@ criteria = "safe-to-run"
 version = "1.53.1"
 criteria = "safe-to-deploy"
 
+[[exemptions.tokio]]
+version = "1.54.2"
+criteria = "safe-to-deploy"
+
 [[exemptions.tokio-macros]]
 version = "2.7.2"
 criteria = "safe-to-deploy"
@@ -997,6 +1037,10 @@ criteria = "safe-to-run"
 
 [[exemptions.url]]
 version = "2.5.8"
+criteria = "safe-to-deploy"
+
+[[exemptions.url]]
+version = "2.5.9"
 criteria = "safe-to-deploy"
 
 [[exemptions.utf8-zero]]
@@ -1089,6 +1133,10 @@ criteria = "safe-to-run"
 
 [[exemptions.windows-sys]]
 version = "0.52.0"
+criteria = "safe-to-deploy"
+
+[[exemptions.windows-sys]]
+version = "0.52.0"
 criteria = "safe-to-run"
 
 [[exemptions.windows-sys]]
@@ -1097,7 +1145,15 @@ criteria = "safe-to-deploy"
 
 [[exemptions.windows-targets]]
 version = "0.52.6"
+criteria = "safe-to-deploy"
+
+[[exemptions.windows-targets]]
+version = "0.52.6"
 criteria = "safe-to-run"
+
+[[exemptions.windows_aarch64_gnullvm]]
+version = "0.52.6"
+criteria = "safe-to-deploy"
 
 [[exemptions.windows_aarch64_gnullvm]]
 version = "0.52.6"
@@ -1105,7 +1161,15 @@ criteria = "safe-to-run"
 
 [[exemptions.windows_aarch64_msvc]]
 version = "0.52.6"
+criteria = "safe-to-deploy"
+
+[[exemptions.windows_aarch64_msvc]]
+version = "0.52.6"
 criteria = "safe-to-run"
+
+[[exemptions.windows_i686_gnu]]
+version = "0.52.6"
+criteria = "safe-to-deploy"
 
 [[exemptions.windows_i686_gnu]]
 version = "0.52.6"
@@ -1113,7 +1177,15 @@ criteria = "safe-to-run"
 
 [[exemptions.windows_i686_gnullvm]]
 version = "0.52.6"
+criteria = "safe-to-deploy"
+
+[[exemptions.windows_i686_gnullvm]]
+version = "0.52.6"
 criteria = "safe-to-run"
+
+[[exemptions.windows_i686_msvc]]
+version = "0.52.6"
+criteria = "safe-to-deploy"
 
 [[exemptions.windows_i686_msvc]]
 version = "0.52.6"
@@ -1121,11 +1193,23 @@ criteria = "safe-to-run"
 
 [[exemptions.windows_x86_64_gnu]]
 version = "0.52.6"
+criteria = "safe-to-deploy"
+
+[[exemptions.windows_x86_64_gnu]]
+version = "0.52.6"
 criteria = "safe-to-run"
 
 [[exemptions.windows_x86_64_gnullvm]]
 version = "0.52.6"
+criteria = "safe-to-deploy"
+
+[[exemptions.windows_x86_64_gnullvm]]
+version = "0.52.6"
 criteria = "safe-to-run"
+
+[[exemptions.windows_x86_64_msvc]]
+version = "0.52.6"
+criteria = "safe-to-deploy"
 
 [[exemptions.windows_x86_64_msvc]]
 version = "0.52.6"
