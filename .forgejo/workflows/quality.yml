@@ -36,3 +36,4 @@ jobs:
 # DEFINITIVE verification (kit-fj-v1 @ 38b15ff, tag actually synced) 0505
 # DEFINITIVE round (kit-fj-v1 tag synced to repaired kit) 0506
 # restore + verify on forgejo 17 (post-migration) 1036
+# FINAL verification (forgejo 17 stable, repos confirmed, estate image) 1037
