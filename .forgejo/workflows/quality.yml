@@ -7,8 +7,9 @@ permissions:
   contents: read
 jobs:
   quality:
-    uses: wyatt_admin/engineering-standards/.forgejo/workflows/rust-kit.yml@kit-fj-v1
+    uses: wyatt_admin/engineering-standards/.forgejo/workflows/rust-kit.yml@kit-fj-v2
     with:
+      depth: deep
       tier: a
       all-features: true
       runs-on: kit-rust # kit-fj-v1 adopt r2
